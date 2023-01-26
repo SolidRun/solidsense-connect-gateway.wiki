@@ -1,6 +1,6 @@
 This is an example how to updating a SolidSense N6 board.
 
-Download the last N6 image mender on your board and install it following theses commands (please check the latest firmware before):
+Download the lastest N6 image mender on your board and install it following theses commands (please check the latest firmware before):
 
 ```
 # mender install https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.0.2/n6gsdl-core-image-minimal-Solidsense-2.0.2-2023010500.mender
