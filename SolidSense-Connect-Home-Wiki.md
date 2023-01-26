@@ -35,8 +35,6 @@ SolidSense Compact Edge Gateway is a low cost, deployment focused edge IoT gatew
 Software informations
 ---------------------
 * N8 indoor     : imx8mnc
-* N8 outdoor    : coming soon
-* N8 industrial : BOM in progress
 
 Hardware informations
 ----------------------
@@ -50,3 +48,6 @@ Hardware informations
 |SRG0404        | SolidSense N8 Compact - WiFi LTE Extended                          |
 |SRG0405.01SD   | SolidSense N8 Compact - WiFi BLE-UBLOX LTE RS485 CAN ETH-Atheros   |
 |SRG0405.02SD   | SolidSense N8 Compact - WiFi BLE-FWM LTE POE RS485 CAN ETH-ADIN    |
+
+* N8 outdoor    : coming soon
+* N8 industrial : BOM in progress
