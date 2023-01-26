@@ -1,6 +1,5 @@
 # Kura
-Accessing Kura
-
+## Accessing Kura
 ### Accessing the gateway Kura web interface
 After starting the gateway, you have to wait 4 min before being able to connect to Kura.  
 
