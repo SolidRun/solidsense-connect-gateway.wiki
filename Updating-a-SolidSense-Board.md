@@ -1,7 +1,3 @@
-Welcome to the Solidsense-Connect wiki!
-
-**# Updating a SolidSense Board**
-----------------------------
 This is an example how to updating a SolidSense N6 board.
 
 Download the last N6 image mender on your board and install it following theses commands:
