@@ -16,20 +16,20 @@ To connect to Kapua you need the username and password that have been assigned t
 
 This article is just a quick start guide for Kapua and does not by far describe all the available features.
 
-![](blob:https://solidrun.atlassian.net/29d3ed96-036a-49c4-bc26-e33855f9f830#media-blob-url=true&id=76c2b0c1-8c1e-4848-be3a-002c29ba972d&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Login.png&size=2093060&height=491&width=982&alt=)
+<img src="https://user-images.githubusercontent.com/102627983/220947197-11d7fe6d-9643-45f9-ba92-66dd4ee8a018.png" width=75%>
 
 Then select **Devices** on the left to see all the gateways of your account
 
 Managing devices
 ----------------
 
-![](blob:https://solidrun.atlassian.net/638efd5a-0dab-48dc-8bb8-2e4efa784138#media-blob-url=true&id=30f31fd7-acbb-464c-a2e7-37703a5c4f35&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Devices.png&size=98088&height=525&width=987&alt=)
+<img src="https://user-images.githubusercontent.com/102627983/220950415-a8e67d59-4e88-48e4-97a0-81f1b01d0554.png" width=75%>
 
 Devices with a green plug are connected while those with a yellow plug are not yet reachable and no action can be performed on these gateways. By clicking on 1 gateway connected there several information actions that can be done using the series of tabs below.
 
 If a device that is expected to be seen is not appearing, this is most of the case a problem with the gateway MQTT credentials (account/username/password). Please re-check these parameters.
 
-![](blob:https://solidrun.atlassian.net/78bfb562-390a-44c5-ae62-9377f0592ac0#media-blob-url=true&id=d2e0a06e-2f2d-46e5-932b-fa6012457163&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Devices-Actions.png&size=110915&height=536&width=987&alt=)
+![Kapua-Devices-Actions](https://user-images.githubusercontent.com/102627983/220950967-a6b251a2-bcd0-47fc-be8c-ef8ebf320d57.png)
 
 ### Possible actions/information available
 
@@ -48,18 +48,15 @@ If a device that is expected to be seen is not appearing, this is most of the ca
 *   Commands: capability to send Linux command line commands to be executed on the gateway. The working directory in /tmp. Some files can be uploaded on the gateway (and will be stored in /tmp) in .zip format and will be unzipped automatically after download. Non zipped file will NOT be downloaded. This service (Command Service) needs to be enabled either on Kura or on Kapua before use.
     
 
-![](blob:https://solidrun.atlassian.net/6faa7e52-a84a-4545-a888-13e4cf3e21e6#media-blob-url=true&id=c5b5211c-c85b-46f2-a95c-716efa54108a&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Devices-Configuration.png&size=97780&height=493&width=808&alt=)
+![Kapua-Devices-Configuration](https://user-images.githubusercontent.com/102627983/220951229-33458d23-2588-40d1-be1c-4b7b99490ac9.png)
 
-**Please note**
+:warning: **Please note**
 
 Changing the MQTT data transport parameters allow to re-parent a gateway to another account or another cloud, but if any parameter is wrong a direct connection to the gateway (via Kura web) will be needed to recover.
 
-  
-  
+![Kapua-Devices-Commands](https://user-images.githubusercontent.com/102627983/220951336-34980fe7-63f7-4097-a402-12feb7de7243.png)
 
-![](blob:https://solidrun.atlassian.net/7d8c7580-94b3-4a40-9aff-64d4fa751b1d#media-blob-url=true&id=9d4943f2-d052-4249-9805-09588aa090bd&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Devices-Commands.png&size=90858&height=525&width=809&alt=)
-
-**Please note**
+:warning: **Please note**
 
 Commands are executed as root and there is no control nor security mechanism. So to use with great care to avoid to put the gateway in a non reachable state to will force a field operation to recover it.
 
@@ -70,7 +67,7 @@ Managing Kapua account
 
 It is always possible to add new users to your account using the Users screen
 
-![](blob:https://solidrun.atlassian.net/3c98bcb2-8646-4931-9b07-a5b1827b73ba#media-blob-url=true&id=9d488e98-6a11-44d8-93c3-0c696204bb7c&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Users.png&size=64557&height=505&width=984&alt=)
+![Kapua-Users](https://user-images.githubusercontent.com/102627983/220952607-d4155fc6-f976-45a9-9e04-169ee8617122.png)
 
 Click on the +add button and a pop-up window will open asking for the user name and password. Warning password rule is enforced and you need to follow the indications.
 
@@ -80,7 +77,7 @@ After the user as been created you need to assign to him a role and permissions 
 
 This is a powerful feature of Kapua. You can create a hierarchy of accounts to which user and gateways will be attached. Users belonging to an account at one particular level of the hierarchy will have access to all gateway that account and all child accounts. This is mainly used to create multi-tenant schemes where you can create child accounts per customer (or site or whatever) and then create accounts for gateways and users in that specific account.
 
-![](blob:https://solidrun.atlassian.net/6bf2a46f-3360-4d99-a723-4ae61be7c28c#media-blob-url=true&id=f0c848eb-dbee-41bc-a411-358444cbf496&collection=contentId-264142858&contextId=264142858&mimeType=image%2Fpng&name=Kapua-Child-account.png&size=82050&height=507&width=983&alt=)
+![Kapua-Child-account](https://user-images.githubusercontent.com/102627983/220952668-c7a79424-1cb1-41b4-b142-3daaf6d11d2c.png)
 
 After creating a child account you need to adjust the following settings:
 
