@@ -51,6 +51,7 @@ The important pages for configuration on the left are
 Network
 
 Cloud Connections
+---------------------
 
 ⚠️ **Please Note**
 
@@ -58,10 +59,8 @@ By default during installation, the gateway is initialized with Kapua credential
 
 Cellular (ppp0) => disabled. When never configured appears as ‘2-1.2’
 
-Connection to Ethernet  
-  
-
-----------------------------
+Connection to Ethernet
+---------------------
 
 ![image-20211226-121438](https://user-images.githubusercontent.com/102627983/220957635-f38fe4a7-ce90-4f7b-8e02-0312eadedda4.png)
 
