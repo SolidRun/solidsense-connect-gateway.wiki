@@ -1,4 +1,9 @@
 # Kura
+
+- [Accessing Kura](#accessing-kura)
+  - [Accessing the gateway Kura web interface](#accessing-the-gateway-kura-web-interface)
+- [Execute commands on the gateway via Kura](#execute-commands-on-the-gateway-via-kura)
+
 ## Accessing Kura
 ### Accessing the gateway Kura web interface
 After starting the gateway, you have to wait 4 min before being able to connect to Kura.  
