@@ -95,9 +95,9 @@ Please see below picture to get the serial number for SSID of the network.
 Wirepas
 ----------
 
-If you are using SolidSense as a Wirepas gateway you can directly configure your Wirepas gateway by referring to [Configuring and testing the Wirepas gateway software](https://solidrun.atlassian.net/wiki/spaces/developer/pages/263946241 "https://solidrun.atlassian.net/wiki/spaces/developer/pages/263946241") .
+If you are using SolidSense as a Wirepas gateway you can directly configure your Wirepas gateway by referring to [Configuring and testing the Wirepas gateway software](https://github.com/solidsense-connect/Solidsense-connect-gateway/wiki/Wirepas:-Configuring-and-testing-the-Wirepas-gateway-software) .
 
-For flashing or re-flashing wirepas sinks, please refer to [Flashing or Re-flashing Wirepas sinks on SolidSense gateway (V0.9 and up)](/wiki/spaces/developer/pages/263684108 "/wiki/spaces/developer/pages/263684108") .
+For flashing or re-flashing wirepas sinks, please refer to [Flashing or Re-flashing Wirepas sinks on SolidSense gateway (V0.9 and up)](https://github.com/solidsense-connect/Solidsense-connect-gateway/wiki/Wirepas:-Flashing-or-Re-flashing-Wirepas-sinks-on-SolidSense-gateway-(V0.9-and-up)) .
 
 CanBus and RS485
 ----------------
