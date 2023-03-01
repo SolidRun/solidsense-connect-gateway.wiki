@@ -66,7 +66,7 @@ Programming flash of type <wirepas> with file <wp_fw.hex>.
 wrote 121312 bytes from file /tmp/wp_fw.hex in 21.538822s (5.500 KiB/s)
 ```
 
-After flashing the simplest solution to enable Wirepas is to use the [Configuring and testing the Wirepas gateway software | Prerequisite-and-installation](https://solidrun.atlassian.net/wiki/spaces/developer/pages/263946241/Configuring+and+testing+the+Wirepas+gateway+software#Prerequisite-and-installation "https://solidrun.atlassian.net/wiki/spaces/developer/pages/263946241/Configuring+and+testing+the+Wirepas+gateway+software#Prerequisite-and-installation") .
+After flashing the simplest solution to enable Wirepas is to use the [Configuring and testing the Wirepas gateway software | Prerequisite-and-installation](https://github.com/solidsense-connect/Solidsense-connect-gateway/wiki/Wirepas:-Configuring-and-testing-the-Wirepas-gateway-software).
 
 #### Flashing the Wirepas sink for upgrade
 
