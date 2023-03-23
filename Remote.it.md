@@ -46,7 +46,7 @@ To access the gateway the recommendation is to create 2 local services, for Kura
 - ssh (on port 22 by default)
 
 #### Directly on remote.it application website:  
-<img src="https://user-images.githubusercontent.com/103129261/227223036-4152c266-9045-481a-a96c-b60d978d9056.png" width=60%>
+<img src="https://user-images.githubusercontent.com/103129261/227227172-5d7009a7-ee74-4ace-840f-f55218eb4600.png" width=60%>
 
 #### Or via command line:  
 ```
