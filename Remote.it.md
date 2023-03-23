@@ -16,7 +16,7 @@ That service is very simple to setup and use:
 4. From the web page of the service, you can then open a Kura web interface or get a proxy url to open an SSH session.
 
 ## Installing the [Remote.it](http://remote.it/) client on the gateway
-First, depending on your gateway, execute the one of the following commands to install the binaries on the gateway. It will install the binaries in the folder `/usr/bin/` which is in the $PATH :  
+First, depending on your gateway, execute the one of the following commands to install the binary on the gateway. It will install the binary in the folder `/usr/bin/` and rename it "remoteit" :  
 N6 gateway: `wget https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux -O /usr/bin/remoteit`  
 N8 gateway: `wget https://downloads.remote.it/cli/v3.0.21/remoteit.aarch64-linux -O /usr/bin/remoteit`
 
