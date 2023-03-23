@@ -39,7 +39,7 @@ You should see the gateway in your remote.it account 😊
 
 <img src="https://user-images.githubusercontent.com/103129261/227221868-fbeed45b-712a-4147-a272-67444fbd4874.png" width=70%>
 
-## Configuring the service client on the gateway
+## Configuring the services between remote.it and the gateway
 
 To access the gateway the recommendation is to create 2 local services, for Kura and ssh:
 - Kura (https on port 443)
