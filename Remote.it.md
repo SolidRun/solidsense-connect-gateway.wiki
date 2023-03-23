@@ -16,12 +16,14 @@ That service is very simple to setup and use:
 4. From the web page of the service, you can then open a Kura web interface or get a proxy url to open an SSH session.
 
 ## Installing the [Remote.it](http://remote.it/) client on the gateway
-Execute the following commands to install the binaries on the gateway. It will install the binaries in the folder /usr/bin/ which is in the $PATH :  
+First, depending on your gateway, execute the one of the following commands to install the binaries on the gateway. It will install the binaries in the folder `/usr/bin/` which is in the $PATH :  
+N6 gateway: `wget https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux -O /usr/bin/remoteit`  
+N8 gateway: `wget https://downloads.remote.it/cli/v3.0.21/remoteit.aarch64-linux -O /usr/bin/remoteit`
+
+Then execute installation:
 ```
-wget https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux -O /usr/bin/remoteit
 chmod +x /usr/bin/remoteit
 sudo remoteit agent install
-
 ```
 The remote.it is now installed, you can execute for example `remoteit help` to see the list of commands.  
 
@@ -45,17 +47,17 @@ To access the gateway the recommendation is to create 2 local services, for Kura
 - Kura (https on port 443)
 - ssh (on port 22 by default)
 
-#### Directly on remote.it application website:  
-<img src="https://user-images.githubusercontent.com/103129261/227227172-5d7009a7-ee74-4ace-840f-f55218eb4600.png" width=80%>
-
-#### Or via command line:  
+#### Via command line:  
 ```
 remoteit add --name ssh --type SSH --port 22
 remoteit add --name Kura --type HTTPS --port 443
 ```
 If you just type `sudo remoteit add`, it will ask you to enter the name, service type, ...
 
+#### Or Directly on remote.it application website:  
+<img src="https://user-images.githubusercontent.com/103129261/227227172-5d7009a7-ee74-4ace-840f-f55218eb4600.png" width=80%>
+
 ## Link to documentation from remote.it website :  
-[Remoteit cli binaries](https://www.remote.it/download-list?products=cli), (for N6/N8 :"[Linux Debian (CPU v7)](https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux)")  
+[Remoteit cli binaries](https://www.remote.it/download-list?products=cli), N6: [Linux arm-v7](https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux) | N8: [Linux aarch64](https://downloads.remote.it/cli/v3.0.21/remoteit.aarch64-linux)  
 [Installation remote.it cli](https://docs.remote.it/software/cli/overview)  
 [CLI usage](https://docs.remote.it/developer-tools/cli-usage)  
