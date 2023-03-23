@@ -37,7 +37,7 @@ sudo remoteit register --name `hostname`
 ```
 You should see the gateway in your remote.it account 😊
 
-<img src="https://user-images.githubusercontent.com/103129261/227221868-fbeed45b-712a-4147-a272-67444fbd4874.png" width=60%>
+<img src="https://user-images.githubusercontent.com/103129261/227221868-fbeed45b-712a-4147-a272-67444fbd4874.png" width=70%>
 
 ## Configuring the service client on the gateway
 
@@ -46,7 +46,7 @@ To access the gateway the recommendation is to create 2 local services, for Kura
 - ssh (on port 22 by default)
 
 #### Directly on remote.it application website:  
-<img src="https://user-images.githubusercontent.com/103129261/227227172-5d7009a7-ee74-4ace-840f-f55218eb4600.png" width=60%>
+<img src="https://user-images.githubusercontent.com/103129261/227227172-5d7009a7-ee74-4ace-840f-f55218eb4600.png" width=80%>
 
 #### Or via command line:  
 ```
