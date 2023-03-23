@@ -6,8 +6,8 @@ Step 1: Download the signed Mender artifact (if you don’t have your own Mender
 
 You have to select the SolidSense software release and the hardware architecture as there is 2 artifacts for each release: 1 for Dual Lite CPU and one for Quad Core ones. The Mender artifact shall be accessible on the gateway and we propose two solutions: Download from an external computer on an USB drive that will be mounted on the gateway for installation or download directly on the gateway via the ‘curl’ command.
 ```
-# Download the release 1.1a on the gateway (assuming solidsense home dir)
-# curl -o Solidsense-1.1a-2020120300.mender https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.1.0/n6gsdl-core-image-minimal-Solidsense-2.1-rc2-2023011800.mender
+# Download the release 2.1.0 on the gateway (assuming solidsense home dir)
+# curl -o Solidsense-2.1-rc2-2023011800.mender https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.1.0/n6gsdl-core-image-minimal-Solidsense-2.1-rc2-2023011800.mender
 ```
 
 Step 2: Install the new release
@@ -15,7 +15,7 @@ Step 2: Install the new release
 # install the previously downloaded image# assuming that current directory is solidsense home dir
 # The file name is to be adjusted versus the downloaded file name
 sudo su
-mender install Solidsense-1.1a-2020120300.mender
+mender install Solidsense-2.1-rc2-2023011800.mender
 # or mender install <URL> ex : mender install https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.1.0/n6gsdl-core-image-minimal-Solidsense-2.1-rc2-2023011800.mender
 mender commit
 reboot
