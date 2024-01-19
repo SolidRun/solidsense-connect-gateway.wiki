@@ -4,19 +4,21 @@ Rather than re-flashing completely the gateway storage via full image flash, it 
 
 Step 1: Download the signed Mender artifact (if you don’t have your own Mender server) from here : [Images SolidSense](https://images.solidsense.io/SolidSense/mender/SolidRun-signed/index.html)
 
-You have to select the SolidSense software release and the hardware architecture as there is 2 artifacts for each release: 1 for Dual Lite CPU and one for Quad Core ones. The Mender artifact shall be accessible on the gateway and we propose two solutions: Download from an external computer on an USB drive that will be mounted on the gateway for installation or download directly on the gateway via the ‘curl’ command.
-```
-# Download the release 2.1.0 on the gateway (assuming solidsense home dir)
-# curl -o Solidsense-2.1-rc2-2023011800.mender https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.1.0/n6gsdl-core-image-minimal-Solidsense-2.1-rc2-2023011800.mender
-```
+You have to select the SolidSense software release and the hardware architecture according to your gateway described at the bottom of the page. The Mender artifact shall be accessible on the gateway and we propose two solutions:
+- download from an external computer on an USB drive that will be mounted on the gateway for installation 
+- or upgrade the gateway directly via the URL.
 
-Step 2: Install the new release
+Exemple for N6 gateway with Solidsense-2.1.0-rc3:
 ```
-# install the previously downloaded image# assuming that current directory is solidsense home dir
-# The file name is to be adjusted versus the downloaded file name
 sudo su
-mender install Solidsense-2.1-rc2-2023011800.mender
-# or mender install <URL> ex : mender install https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.1.0/n6gsdl-core-image-minimal-Solidsense-2.1-rc2-2023011800.mender
+
+# In case of downloading the file
+mender install /path/to/file/Solidsense-2.1.0-rc3-2023101700.mender
+
+# or with the URL
+mender install https://images.solidsense.io/SolidSense/mender/SolidRun-signed/2.1.0-rc3/n6gsdl-core-image-minimal-Solidsense-2.1.0-rc3-2023101700.mender
+
+# Then
 mender commit
 reboot
 ```
@@ -27,7 +29,7 @@ You can check the firmware version installed on your gateway with the command `m
 
 During the upgrade phase, only the read-only root file system (rofs) is upgraded while all the modifications and configuration that resides in the overlay file system are left unchanged. However, in some cases some changes between rofs and ovfs are not fully compatible leading to dysfunctional systems.
 
-To recover the best is to rebuild the ovfs from scratch using: `/opt/scripts/restart –wipe`
+To recover the best is to rebuild the ovfs from scratch using: `/opt/scripts/restart –-wipe`
 
 This will erase also all configurations and changes that were applied in the ovfs. However, if the configuration is built from the provisioning system it will automatically be rebuilt. It is safe to have a way to rebuild gateway configuration is case of major upgrade.
 
