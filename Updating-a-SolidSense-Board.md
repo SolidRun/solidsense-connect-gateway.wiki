@@ -2,12 +2,13 @@
 
 Rather than re-flashing completely the gateway storage via full image flash, it could be simpler to perform a local upgrade of the image using Mender.
 
-Step 1: Download the signed Mender artifact (if you don’t have your own Mender server) from here : [Images SolidSense](https://images.solidsense.io/SolidSense/mender/SolidRun-signed/index.html)
+Step 1: Find the signed Mender artifact (if you don’t have your own Mender server) from here : [Images SolidSense](https://images.solidsense.io/SolidSense/mender/SolidRun-signed/index.html)
 
 You have to select the SolidSense software release and the hardware architecture according to your gateway described at the bottom of the page. The Mender artifact shall be accessible on the gateway and we propose two solutions:
 - download from an external computer on an USB drive that will be mounted on the gateway for installation 
 - or upgrade the gateway directly via the URL.
 
+Step 2: Install the new release  
 Exemple for N6 gateway with Solidsense-2.1.0-rc3:
 ```
 sudo su
