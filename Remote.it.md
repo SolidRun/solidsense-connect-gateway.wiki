@@ -17,8 +17,9 @@ That service is very simple to setup and use:
 
 ## Installing the [Remote.it](http://remote.it/) client on the gateway
 First, depending on your gateway, execute the one of the following commands to install the binary on the gateway. It will install the binary in the folder `/usr/bin/` and rename it "remoteit" :  
-N6 gateway: `wget https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux -O /usr/bin/remoteit`  
-N8 gateway: `wget https://downloads.remote.it/cli/v3.0.21/remoteit.aarch64-linux -O /usr/bin/remoteit`
+N6 gateway: `wget https://downloads.remote.it/cli/v3.0.38/remoteit.arm-v7-linux -O /usr/bin/remoteit`  
+N8 gateway: `wget https://downloads.remote.it/cli/v3.0.38/remoteit.aarch64-linux -O /usr/bin/remoteit`  
+(You can check the latest version [here](https://www.remote.it/download-list?platform-list=linux-debian&products=cli#Download-Results))
 
 Then execute installation:
 ```
@@ -58,6 +59,6 @@ If you just type `sudo remoteit add`, it will ask you to enter the name, service
 <img src="https://user-images.githubusercontent.com/103129261/227227172-5d7009a7-ee74-4ace-840f-f55218eb4600.png" width=80%>
 
 ## Link to documentation from remote.it website :  
-[Remoteit cli binaries](https://www.remote.it/download-list?products=cli), N6: [Linux arm-v7](https://downloads.remote.it/cli/v3.0.21/remoteit.arm-v7-linux) | N8: [Linux aarch64](https://downloads.remote.it/cli/v3.0.21/remoteit.aarch64-linux)  
+[Remoteit cli binaries](https://www.remote.it/download-list?platform-list=linux-debian&products=cli#Download-Results), N6: [Linux arm-v7](https://downloads.remote.it/cli/v3.0.38/remoteit.arm-v7-linux) | N8: [Linux aarch64](https://downloads.remote.it/cli/v3.0.38/remoteit.aarch64-linux)  
 [Installation remote.it cli](https://docs.remote.it/software/cli/overview)  
 [CLI usage](https://docs.remote.it/developer-tools/cli-usage)  
